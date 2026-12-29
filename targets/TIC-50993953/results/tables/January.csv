@@ -1,0 +1,8 @@
+date,label,type,start_UTC,end_UTC,trial_period_days
+2027-01-24,38.0455 d,hypothesis,02:50,07:09,38.0455089
+2027-01-24,76.091 d,hypothesis,02:13,07:46,76.0909928
+2027-01-05,57.0683 d,hypothesis,02:16,06:36,57.0682614
+2027-01-05,"Cerro Tololo, Chile",site,01:25,08:06,
+2027-01-05,"San Pedro Mártir, Mexico",site,04:34,08:06,
+2027-01-24,"Cerro Tololo, Chile",site,01:20,07:34,
+2027-01-24,"San Pedro Mártir, Mexico",site,03:20,08:39,

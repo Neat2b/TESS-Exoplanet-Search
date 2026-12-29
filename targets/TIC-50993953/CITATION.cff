@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 50993953 — Three TESS eclipses and a displaced source fit
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: The 2019 event in Sector 7 recurs in Sectors 33 and 87. The three fitted losses span
+  about 0.08 percentage points. The last difference image places the missing light about 5″ southwest
+  of TIC 50993953.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

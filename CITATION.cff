@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: Five repeating signals in the T16 single-event sample
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: An AI-assisted, archival reanalysis of TESS event windows in five fields selected from
+  Roth et al. (2026). The companion classifications are unresolved.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

@@ -1,0 +1,4 @@
+trial_cycle,sector,center_reference_BTJD,first_BTJD,last_BTJD,n_selected,nominal_cadence_s,date_TDB,depth_ppt,scatter_ppt,measurement
+0,7,1500.20908613,1499.95360078,1500.47442889,26,1800,2019-01-16,19.89231894,1.11514765,"fixed control template, robust scatter of off-event controls"
+19,33,2223.07443682,2222.80746627,2223.34219044,78,600,2021-01-08,19.10936888,0.92013069,"fixed control template, robust scatter of off-event controls"
+57,87,3668.80329937,3668.53425256,3669.07130579,233,200,2024-12-24,19.45921898,1.25175303,"fixed control template, robust scatter of off-event controls"

@@ -1,0 +1,4 @@
+sector,filename,sha256_fits,N_cadences,N_clean,x0_target,y0_target,pixel_scale
+7,tess-s0007-1-1_109.058391_-3.098759_9x9_astrocut.fits,7f4ccc6cc43a4cef4df7a68ebd39a27695dc142021e717863af8145329b18c45,1093,1086,4.70647039,4.20786217,1 column or row per cutout pixel
+33,tess-s0033-1-2_109.058391_-3.098759_9x9_astrocut.fits,8c9ee2f4cbb2ac7f6656cc0fd8772b215d1d9ad2bf9d6a0916cc9b8e288e7319,3495,3461,4.96592550,4.61389445,1 column or row per cutout pixel
+87,tess-s0087-1-2_109.058391_-3.098759_9x9_astrocut.fits,9a179b7bca6545b0891c33b869e70005513fb7d0f8c65815f97bb8c802728e55,11350,9360,4.53191781,4.61261855,1 column or row per cutout pixel

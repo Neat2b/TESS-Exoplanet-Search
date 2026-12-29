@@ -1,0 +1,63 @@
+{
+  "edition": "0.1.0",
+  "review_date": "2026-12-29",
+  "source_table": "https://content.cld.iop.org/journals/0067-0049/284/1/19/revision3/apjsae5b6ct2_mrt.txt",
+  "parent_entries": 411,
+  "ai_assisted": true,
+  "planetary_origin_established": false,
+  "scope": "Selected event checks. No blind search or occurrence inference.",
+  "counts": {
+    "n_display_events": 109,
+    "n_display_samples": 26073,
+    "n_pixel_windows": 111,
+    "n_pixel_samples": 43028,
+    "n_pixel_sectors": 88
+  },
+  "targets": [
+    {
+      "tic": "50993953",
+      "t16_row": 132,
+      "n_display_events": 3,
+      "n_display_samples": 337,
+      "n_pixel_windows": 3,
+      "n_pixel_samples": 640,
+      "n_pixel_sectors": 3
+    },
+    {
+      "tic": "401317722",
+      "t16_row": 284,
+      "n_display_events": 2,
+      "n_display_samples": 508,
+      "n_pixel_windows": 2,
+      "n_pixel_samples": 944,
+      "n_pixel_sectors": 2
+    },
+    {
+      "tic": "33765894",
+      "t16_row": 408,
+      "n_display_events": 49,
+      "n_display_samples": 9566,
+      "n_pixel_windows": 49,
+      "n_pixel_samples": 11299,
+      "n_pixel_sectors": 36
+    },
+    {
+      "tic": "161173780",
+      "t16_row": 8,
+      "n_display_events": 6,
+      "n_display_samples": 1348,
+      "n_pixel_windows": 6,
+      "n_pixel_samples": 2479,
+      "n_pixel_sectors": 6
+    },
+    {
+      "tic": "38683089",
+      "t16_row": 30,
+      "n_display_events": 49,
+      "n_display_samples": 14314,
+      "n_pixel_windows": 51,
+      "n_pixel_samples": 27666,
+      "n_pixel_sectors": 41
+    }
+  ]
+}

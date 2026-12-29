@@ -1,0 +1,33 @@
+{
+  "tic": "401317722",
+  "ra_deg": "191.82909554",
+  "dec_deg": "-35.78143875",
+  "Tmag": "13.79700000",
+  "Vmag": "14.65600000",
+  "dr3": "6155656190734059648",
+  "t16_row": 284,
+  "fit_epoch_btjd": 1579.405506650116,
+  "fit_spacing_days": 40.38326459782232,
+  "fit_duration_hours": 8.289927,
+  "n_display_events": 2,
+  "n_display_sectors": 2,
+  "n_display_samples": 508,
+  "n_pixel_windows": 2,
+  "n_pixel_sectors": 2,
+  "n_pixel_samples": 944,
+  "time_system": "BJD_TDB minus 2457000. Pixel subsets retain native TESSCut TIME.",
+  "version": "0.1.0",
+  "review_date": "2026-12-29",
+  "planetary_origin_established": false,
+  "ai_assisted": true,
+  "published_table2": {
+    "printed_gaia": "6155656190733260288",
+    "tic": "401317722",
+    "sector": "10",
+    "camera": "1",
+    "ccd": "2",
+    "duration_d": "0.3181",
+    "btjd": "1579.40318",
+    "depth_mag": "0.0069"
+  }
+}

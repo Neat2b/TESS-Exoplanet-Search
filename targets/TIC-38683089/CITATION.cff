@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 38683089 — A long eclipse at 22.6795 days
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: A repeating loss lasting nearly 9½ hours is visible in TESS. A separate extraction retained
+  49 of 51 windows, including the Sector 2 event. The companion could be stellar.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

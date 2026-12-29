@@ -1,0 +1,7 @@
+trial_cycle,sector,center_reference_BTJD,first_BTJD,last_BTJD,n_selected,nominal_cadence_s,date_TDB,depth_ppt,scatter_ppt,measurement
+0,1,1326.80071888,1326.51549714,1327.09884332,29,1800,2018-07-27,49.71008152,5.55691351,"central contrast, translated-window robust scatter"
+70,68,3164.09880485,3163.79494434,3164.40374533,264,200,2023-08-07,47.21091923,3.67122052,"central contrast, translated-window robust scatter"
+98,95,3899.02071570,3898.71688368,3899.32568108,264,200,2025-08-11,50.53723703,4.50334154,"central contrast, translated-window robust scatter"
+107,102,4135.23510987,4134.93152274,4135.54035742,264,200,2026-04-04,49.10971024,3.59463259,"central contrast, translated-window robust scatter"
+109,104,4187.73603785,4187.43080143,4188.03964398,264,200,2026-05-27,42.58233183,5.15366510,"central contrast, translated-window robust scatter"
+110,105,4213.98379055,4213.68031945,4214.28683738,263,200,2026-06-22,47.51395432,3.90729017,"central contrast, translated-window robust scatter"

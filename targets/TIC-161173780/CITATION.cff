@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 161173780 — Six full eclipses at 26.2471 days
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: Five complete eclipses in later TESS sectors match the Sector 1 signal. The six profiles
+  show repeat dimming at a well-defined spacing, but a stellar companion is a strong alternative.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

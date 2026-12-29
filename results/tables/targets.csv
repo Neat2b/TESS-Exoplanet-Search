@@ -1,0 +1,6 @@
+tic,gaia_dr3,t16_row,published_sector,published_btjd,displayed_windows,displayed_sectors,other_windows,photometry_samples,conditional_period_d,conditional_epoch_btjd,duration_h,loss_percent,estimator,interpretation
+50993953,3060050570748370688,132,7,1500.20733,3,3,2,337,38.04550893095878,1500.2094156901135,4.323288,1.91–1.99,Source-profile fits at the target position,Trial spacing · 34 viable single-phase spacings
+401317722,6155656190734059648,284,10,1579.40318,2,2,1,508,40.38326459782232,1579.405506650116,8.289927,2.14–2.51,Source-profile fits at the target position,Trial spacing · 42 viable single-phase spacings
+33765894,4653841298532999552,408,13,1662.93111,49,36,48,9566,19.696561855033572,1662.9362847200784,3.87030967,1.25,Joint aperture fit to 49 events,Repeated spacing · sector-based scale about 1.1 seconds
+161173780,6517444375819159936,8,1,1326.82706,6,6,5,1348,26.24709913880275,1326.8018182380192,4.728,≈4.8,Median central loss in the six selected events,Repeated spacing · two partial events excluded
+38683089,4678131881212276864,30,2,1365.32206,49,41,48,14314,22.679499316174148,1365.3250208894715,9.44938749,≈2.3,Median central loss in 49 retained windows,"Repeated spacing · 51 timing windows, 49 displayed"

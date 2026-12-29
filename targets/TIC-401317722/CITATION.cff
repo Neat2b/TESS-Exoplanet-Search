@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 401317722 — Two TESS eclipses and a 40.38-day timing hypothesis
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: An eclipse in Sector 101 resembles the one reported in Sector 10, 2,544.15 days earlier.
+  A spacing of 40.3833 days predicts dimming in archival ASAS-SN measurements on both odd and
+  even cycles.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data

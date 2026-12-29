@@ -1,0 +1,4 @@
+event,sector,role,n_before,n_core,n_after,status,single_ppt,box_ppt,single_base_e_s,box_base_e_s
+132_007_0,7,display,7,7,7,measured,11.1268089,4.8587819,345.7777837,2864.3399089
+132_033_19,33,display,21,20,21,measured,12.6270218,5.4677620,333.4055882,2465.1658584
+132_087_57,87,display,62,59,62,measured,6.5492420,3.7917817,369.0387293,3163.0341689

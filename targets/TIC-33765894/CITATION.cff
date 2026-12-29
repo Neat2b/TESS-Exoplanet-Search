@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: Please credit the archival surveys, Roth et al. (2026) and this analysis separately when
+  using these results. See the source notes.
+type: software
+title: TIC 33765894 — A 19.69656-day signal in 36 TESS sectors
+authors:
+- name: Independent T16 reanalysis project
+version: 0.1.0
+abstract: The Sector 13 event belongs to a sequence of 49 well-covered TESS dips, including earlier
+  measurements in 2018. A joint fit gives a 1.25% loss lasting 3.87 hours. A planet and a brown
+  dwarf can produce similar profiles.
+keywords:
+- TESS
+- time series
+- transit photometry
+- eclipsing binaries
+- archival data
